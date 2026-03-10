@@ -22,7 +22,7 @@ This project serves as a foundational implementation of **LLM orchestration**, d
 
 ### 1. Clone the repository
 
-````bash
+
 git clone [https://github.com/yourusername/ai-email-writer.git](https://github.com/yourusername/ai-email-writer.git)
 cd ai-email-writer
 
@@ -90,3 +90,4 @@ Building this project involved navigating several environment and integration ch
 
 - **Memory Integration:** Transitioning from stateless, single-prompt generation to a stateful chat API to allow users to refine the generated emails (e.g., "Make the second paragraph shorter").
 - **Auth & Rate Limiting:** Adding user authentication and API rate limiting to protect the LLM endpoints.
+
